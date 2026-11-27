@@ -1,11 +1,14 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/362008479?s=160" width="80" height="80" alt="한땀">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hanttam_horizontal_on_dark.svg">
+    <img src="./assets/hanttam_horizontal.svg" height="64" alt="한땀 HANTTAM">
+  </picture>
 </p>
 
 <h2 align="center">기획, AX, 시장조사, 디자인부터 운영까지<br>한 땀 한 땀 정성으로 만들겠습니다.</h2>
 
 <p align="center">
-  웹·앱 개발사 <b>한땀</b>입니다.<br>
+  소프트웨어 개발사 <b>한땀</b>입니다.<br>
   <a href="https://hanttam.dev"><b>hanttam.dev</b></a> · <a href="mailto:hello@hanttam.dev">hello@hanttam.dev</a>
 </p>
 
